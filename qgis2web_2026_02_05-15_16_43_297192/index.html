@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="initial-scale=1,user-scalable=no,maximum-scale=1,width=device-width">
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <link rel="stylesheet" href="./resources/ol.css">
+        <link rel="stylesheet" href="resources/fontawesome-all.min.css">
+        <link href="resources/photon-geocoder-autocomplete.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="./resources/ol-layerswitcher.css">
+        <link rel="stylesheet" href="./resources/qgis2web.css">
+        <style>
+        html, body {
+            background-color: #ffffff;
+        }
+        .ol-control > * {
+            background-color: #f8f8f8!important;
+            color: #444444!important;
+            border-radius: 0px;
+        }
+        .ol-attribution a, .gcd-gl-input::placeholder, .search-layer-input-search::placeholder {
+            color: #444444!important;
+        }
+        .search-layer-input-search {
+            background-color: #f8f8f8!important;
+        }
+        .ol-control > *:focus, .ol-control >*:hover {
+            background-color: rgba(248, 248, 248, 0.7)!important;
+        } 
+        .ol-control {
+            background-color: rgba(255,255,255,.4) !important;
+            padding: 2px !important;
+        } 
+        </style>
+
+        <style>
+        html, body, #map {
+            width: 100%;
+            height: 100%;
+            padding: 0;
+            margin: 0;
+        }
+        </style>
+        <title>Gestão Ambiental do TPP - PBA 5ª versão</title>
+    </head>
+    <body>
+        <div id="map">
+            <div id="popup" class="ol-popup">
+                <a href="#" id="popup-closer" class="ol-popup-closer"></a>
+                <div id="popup-content"></div>
+            </div>
+        </div>
+        <script src="resources/qgis2web_expressions.js"></script>
+        <script src="./resources/functions.js"></script>
+        <script src="./resources/ol.js"></script>
+        <script src="./resources/ol-layerswitcher.js"></script>
+        <script src="resources/photon-geocoder-autocomplete.min.js"></script>
+        <script src="layers/BatimetriaCPRM2014_1.js"></script><script src="layers/SolosnoCearFUNCEME2024_2.js"></script><script src="layers/FitoecologiaFUNCEME2015_3.js"></script><script src="layers/PotencialidadeHidrogeolgicaCPRM2014_4.js"></script><script src="layers/GeomorfologiaCPRM2014_5.js"></script><script src="layers/TiposclimticosFUNCEME2020_6.js"></script><script src="layers/LitologiaCPRM2020_7.js"></script><script src="layers/PoosSIAGASCPRM2014_8.js"></script><script src="layers/PontosdeamostragemdeRudoAmbiental_9.js"></script><script src="layers/PontosdemonitoramentoQAR_10.js"></script><script src="layers/Pontosdebiotaaquticamartima_11.js"></script><script src="layers/BentosdepraiaInfaunaeEpifauna_12.js"></script><script src="layers/Bentosdefundomarinho_13.js"></script><script src="layers/Monitoramentoderudossubaquticos_14.js"></script><script src="layers/Monitoramentodeplacasderecrutamento_15.js"></script><script src="layers/MonitoramentodaIctiofaunaMarinha_16.js"></script><script src="layers/Trajetodomonitoramentodebiotaporterra_17.js"></script><script src="layers/Registrosdebiotaencalhadade2014a2025porterra_18.js"></script><script src="layers/MonitoramentodebiotaporterraPontoFixo_19.js"></script><script src="layers/LinhasdecostanoPecm20102025_20.js"></script><script src="layers/Pontosamostraisdosperfismorfossedimentares_21.js"></script><script src="layers/Pontosdecoletaembarcado_22.js"></script><script src="layers/PontosdemonitoramentoHoriba_23.js"></script><script src="layers/reademelhorpontodepassagem_24.js"></script><script src="layers/Estruturasoffshore_25.js"></script><script src="layers/reaPorturia_26.js"></script><script src="layers/LimitesmunicipaisIPECE2019_27.js"></script><script src="layers/readoCIPPDecreto2017_28.js"></script><script src="layers/UCEstaoEcolgicadoPecmDecreto308952012_29.js"></script><script src="layers/reasdePreservaoPermanenteFBDS2021_30.js"></script><script src="layers/MassasdguaFBDS2021_31.js"></script><script src="layers/RiosduplosFBDS2021_32.js"></script><script src="layers/RiossimplesFBDS2021_33.js"></script><script src="layers/RodoviasIPECE_34.js"></script><script src="layers/SedesmunicipaisIBGE2015_35.js"></script>
+        <script src="styles/BatimetriaCPRM2014_1_style.js"></script><script src="styles/SolosnoCearFUNCEME2024_2_style.js"></script><script src="styles/FitoecologiaFUNCEME2015_3_style.js"></script><script src="styles/PotencialidadeHidrogeolgicaCPRM2014_4_style.js"></script><script src="styles/GeomorfologiaCPRM2014_5_style.js"></script><script src="styles/TiposclimticosFUNCEME2020_6_style.js"></script><script src="styles/LitologiaCPRM2020_7_style.js"></script><script src="styles/PoosSIAGASCPRM2014_8_style.js"></script><script src="styles/PontosdeamostragemdeRudoAmbiental_9_style.js"></script><script src="styles/PontosdemonitoramentoQAR_10_style.js"></script><script src="styles/Pontosdebiotaaquticamartima_11_style.js"></script><script src="styles/BentosdepraiaInfaunaeEpifauna_12_style.js"></script><script src="styles/Bentosdefundomarinho_13_style.js"></script><script src="styles/Monitoramentoderudossubaquticos_14_style.js"></script><script src="styles/Monitoramentodeplacasderecrutamento_15_style.js"></script><script src="styles/MonitoramentodaIctiofaunaMarinha_16_style.js"></script><script src="styles/Trajetodomonitoramentodebiotaporterra_17_style.js"></script><script src="styles/Registrosdebiotaencalhadade2014a2025porterra_18_style.js"></script><script src="styles/MonitoramentodebiotaporterraPontoFixo_19_style.js"></script><script src="styles/LinhasdecostanoPecm20102025_20_style.js"></script><script src="styles/Pontosamostraisdosperfismorfossedimentares_21_style.js"></script><script src="styles/Pontosdecoletaembarcado_22_style.js"></script><script src="styles/PontosdemonitoramentoHoriba_23_style.js"></script><script src="styles/reademelhorpontodepassagem_24_style.js"></script><script src="styles/Estruturasoffshore_25_style.js"></script><script src="styles/reaPorturia_26_style.js"></script><script src="styles/LimitesmunicipaisIPECE2019_27_style.js"></script><script src="styles/readoCIPPDecreto2017_28_style.js"></script><script src="styles/UCEstaoEcolgicadoPecmDecreto308952012_29_style.js"></script><script src="styles/reasdePreservaoPermanenteFBDS2021_30_style.js"></script><script src="styles/MassasdguaFBDS2021_31_style.js"></script><script src="styles/RiosduplosFBDS2021_32_style.js"></script><script src="styles/RiossimplesFBDS2021_33_style.js"></script><script src="styles/RodoviasIPECE_34_style.js"></script><script src="styles/SedesmunicipaisIBGE2015_35_style.js"></script>
+        <script src="./layers/layers.js" type="text/javascript"></script> 
+        <script src="./resources/Autolinker.min.js"></script>
+        <script src="./resources/qgis2web.js"></script>        
+    </body>
+</html>

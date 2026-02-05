@@ -1,0 +1,1 @@
+var json_SedesmunicipaisIBGE2015_35 = {"type":"FeatureCollection","name":"SedesmunicipaisIBGE2015_35","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[]}
